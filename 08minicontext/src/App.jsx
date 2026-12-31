@@ -6,7 +6,7 @@ function App() {
 
   return (
     <UserContextProvider>
-    <h1>React with Chai</h1>
+    <h1>Entering to React</h1>
     <Login />
     <Profile />
     </UserContextProvider>
